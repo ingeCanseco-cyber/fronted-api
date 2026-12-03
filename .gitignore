@@ -1,3 +1,4 @@
+HEAD
 # Logs
 logs
 *.log
@@ -21,3 +22,21 @@ dist-ssr
 *.sln
 *.sw?
 .vscode
+
+.gitignore del backend
+
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+db.sqlite3
+*.sqlite3
+media/
+staticfiles/
+.vscode/
+.idea/
+5f84b8f87ba841bdfd271e1a80d685f414353779
